@@ -8,18 +8,30 @@
     "start": "next start"
   },
   "dependencies": {
+<<<<<<< HEAD
     "@supabase/ssr": "^0.12.7",
+=======
+>>>>>>> 286180ded561d7f908e07e06795458528de814a8
     "@supabase/supabase-js": "^2.119.2",
     "next": "14.2.15",
     "react": "18.3.1",
     "react-dom": "18.3.1"
   },
   "devDependencies": {
+<<<<<<< HEAD
     "@types/node": "26.6.11",
     "@types/react": "19.3.3",
     "autoprefixer": "10.4.20",
     "postcss": "8.4.47",
     "tailwindcss": "3.4.13",
     "typescript": "7.0.2"
+=======
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "autoprefixer": "10.4.20",
+    "postcss": "8.4.47",
+    "tailwindcss": "3.4.13",
+    "typescript": "^7.0.2"
+>>>>>>> 286180ded561d7f908e07e06795458528de814a8
   }
 }
