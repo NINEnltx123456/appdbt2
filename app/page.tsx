@@ -2,7 +2,7 @@
 
 import { supabase } from "@/lib/supabase";
 
-export default function Test() {
+export default function Home() {
   async function test() {
     const { data, error } = await supabase
       .from("TBL_user")
@@ -13,8 +13,9 @@ export default function Test() {
   }
 
   return (
-    <button onClick={test}>
-      Test Supabase
-    </button>
+    <main>
+      <h1>KeyStore Supabase Test</h1>
+      <button onClick={test}>Test Supabase</button>
+    </main>
   );
 }
